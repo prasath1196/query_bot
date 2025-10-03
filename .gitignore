@@ -1,0 +1,12 @@
+.env 
+venv/
+core/pycache/
+__pycache__/
+.vscode/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+.DS_Store
+.idea/
