@@ -27,9 +27,6 @@ try:
     print(f"  DATABASE_NAME: {os.getenv('DATABASE_NAME', 'NOT SET')}")
 
     db_session = SQLDatabase.from_uri(DATABASE_URI)
-    print(f"✅ Successfully connected to PostgreSQL database!")
-    print(f"Database dialect: {db_session.dialect}")
-    print(f"Available tables: {db_session.get_usable_table_names()}")
 except OperationalError as e:
     print(f"❌ Database connection failed: {e}")
     print(f"Connection string: {DATABASE_URI}")

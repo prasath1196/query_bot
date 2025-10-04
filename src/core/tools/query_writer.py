@@ -44,7 +44,7 @@ def write_query(state: State):
     prompt = query_prompt_template.invoke(
         {
             "dialect": db_session.dialect,
-            "top_k": 10,
+            "top_k": "all",
             "table_info": db_session.get_table_info(),
             "input": state["question"],
         }
